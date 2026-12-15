@@ -1,9 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <sd_roundtable_small.label>mesa redonda (1x1)</sd_roundtable_small.label>
-  <sd_roundtable_small.description>La gente comerá de las mesas si los taburetes o sillas están ubicadas en dirección a ellas.</sd_roundtable_small.description>
-  <sd_roundtable.label>mesa redonda (2x2)</sd_roundtable.label>
-  <sd_roundtable.description>La gente comerá de las mesas si los taburetes o sillas están ubicadas en dirección a ellas.</sd_roundtable.description>
-  <sd_roundtable_big.label>mesa redonda (3x3)</sd_roundtable_big.label>
-  <sd_roundtable_big.description>La gente comerá de las mesas si los taburetes o sillas están ubicadas en dirección a ellas.</sd_roundtable_big.description>
 </LanguageData>
